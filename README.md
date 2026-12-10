@@ -185,7 +185,28 @@ normalize once
 calculate once
 present many times
 ```
+## Final release (team g03-t04)
 
+- Instrument: AAPL - Apple Inc.
+- Benchmark: SP500 - S&P 500
+- Lookback: 1 month, interval: daily
+- Final provider: Bloomberg stage - APPROVED_SAMPLE
+- Data comes from data/sample/bloomberg_reference_sample.json.
+  Live Bloomberg connectivity is not demonstrated.
+
+Install and run from the repository root:
+
+    python -m pip install -r requirements.txt
+    python src/main.py
+    python src/dashboard.py
+
+The dashboard opens on http://127.0.0.1:8050/
+(in Codespaces, open port 8050 in the Ports tab).
+
+Environment: Python 3. LIVE Bloomberg mode only works in the
+instructor-approved Bloomberg environment (ESILV Bloomberg room).
+
+Evidence: evidence/checkpoint-c/<github-username>/
 ## Canonical runtime
 
 Terminal:
